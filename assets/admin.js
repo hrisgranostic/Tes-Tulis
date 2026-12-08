@@ -524,7 +524,7 @@
       if (it) {
         h += '<div class="cols2"><div><div class="r-sub">Indikator perilaku</div><ul class="r-list">' + it.indikator.map(li).join('') + '</ul></div>' +
           '<div><div class="r-sub">Saran pengembangan</div><ul class="r-list">' + it.saran.map(li).join('') + '</ul></div></div>' +
-          '<div class="cols2"><div><div class="r-sub">Saran profesi</div><p class="r-p">' + esc(it.profesi) + '</p></div>' +
+          '<div class="cols2"><div><div class="r-sub">Saran posisi Granostic (selain yang dilamar)</div><p class="r-p">' + esc(it.profesi) + '</p></div>' +
           '<div><div class="r-sub">Pasangan / partner alami</div><p class="r-p">' + esc(it.partner) + '</p></div></div>';
       }
       if (mb.dijawab < mb.total) h += '<p class="r-note">' + (mb.total - mb.dijawab) + ' soal tidak dijawab.</p>';

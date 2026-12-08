@@ -10,10 +10,18 @@
     { v: 'Referensi teman/karyawan Granostic', d: 'Nama & bagian karyawan Granostic' },
     { v: 'Lainnya', d: 'Sebutkan sumbernya (mis. Instagram, kampus, papan pengumuman)' }
   ];
-  var POSISI_PMU = ['Direktur Utama', 'Direktur', 'Finance & Accounting Manager', 'Manajer Medis', 'Sales & Marketing Manager', 'HRGA & IT Manager', 'GP', 'Nurse', 'Admin MCU',
-    'Tenaga Teknis Kefarmasian', 'Radiographer', 'Supervisor Laboratory', 'ATLM', 'Asisten Supervisor Laboratory', 'Marketing', 'Admin Marketing', 'Marketing APD',
-    'Marketing Communication', 'Supervisor Customer Service', 'Customer Service', 'Supervisor GA', 'HR Staff', 'Logistic Staff', 'Waste Controller', 'General Affair Staff',
-    'Driver', 'Dispatch', 'IT Staff', 'Accounting Staff', 'Finance Staff'];
+  // Posisi resmi PT PMU (sama dengan daftar aktif BANK.POSISI di backend)
+  var POSISI_PMU = [
+    "General Manager", "Laboratory Manager", "Penanggung Jawab Lab", "Laboratory Supervisor", "Asisten Lab Supervisor",
+    "ATLM PK (termasuk admin)", "ATLM Mikrobiologi (termasuk admin)", "Clinic Manager", "Penanggung Jawab Klinik", "Clinic Supervisor",
+    "General Practitioner (Dokter Umum)", "Nurse (Perawat)", "Radiographer", "Admin MCU Staff", "Tenaga Teknis Kefarmasian (TTK)",
+    "Apoteker / Apoteker Penanggung Jawab", "Medical Record Staff", "PPR", "Fisikawan Medik (Fismed)", "Sales & Marketing Manager",
+    "Sales & Marketing Coordinator", "Sales Staff", "Marketing Communication Staff", "Sales & Marketing Admin Staff",
+    "Customer Service Supervisor", "Customer Service Staff", "Finance & Accounting Manager", "Finance & Accounting Staff", "HRGA & IT Manager",
+    "HR Staff", "IT Staff", "GA Supervisor", "Engineering Staff", "Logistic Staff", "Waste Controller", "Driver", "Dispatch (Kurir)",
+    "Digital Marketing Staff", "Sekretaris Perusahaan", "IT Supervisor", "HR Supervisor", "Direktur", "Staf Security", "Staf Cleaning Service",
+    "Ketua Tim Mutu"
+  ];
   var STEPS = ['Data pribadi', 'Pendidikan & keahlian', 'Riwayat kerja', 'Lowongan & gaji', 'Tentang Anda', 'Pernyataan'];
   var PERNYATAAN = 'Dengan ini saya menyatakan bahwa seluruh data dan jawaban yang saya isi dalam formulir ini adalah benar, lengkap, dan dapat dipertanggungjawabkan. ' +
     'Apabila di kemudian hari ditemukan data yang tidak benar, saya bersedia menerima konsekuensi sesuai ketentuan perusahaan, termasuk pembatalan proses rekrutmen ' +
